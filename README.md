@@ -1,5 +1,9 @@
 # Persona 4 for PSP
 
+> **Looking for Persona4 PORTABLE?** The public Alpha 1 release (v0.1.0-alpha.1, runtime b651) and the current Windows builder are available in the separate [Persona4 PORTABLE release repository](https://github.com/MeMeNT0xMoRii/persona4-portable-psp). Start with the [Alpha 1 release page](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/releases/tag/v0.1.0-alpha.1) and [installation guide](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/blob/main/docs/installation.md). Report Alpha 1 issues in the [new repository](https://github.com/MeMeNT0xMoRii/persona4-portable-psp/issues/new/choose).
+>
+> The development notes and b176 instructions below are historical and do not describe the current Alpha 1 builder.
+
 ## Current fork development — 21 November 2026
 
 **Persona4-PORTABLE is still an experimental work in progress.** The fork's most recent documented test baseline is **v0.27-dev-perf06** (based on the later b249 code lineage). The next planned development candidate is **v0.27-dev-RESONANCE01**, focusing on PSP Go stability, GE/rendering safety, diagnostic logging, performance and selective 16:9 UI corrections. **RESONANCE01 has not been built, validated or released.** Hardware results from older builds should not be interpreted as measurements of this candidate.
